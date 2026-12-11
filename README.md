@@ -1,6 +1,6 @@
 # SSG CDS Operating Dashboard
 
-Version: v0.3 September 2026 refresh
+Version: v0.4 December 2026 refresh
 
 A lightweight static browser dashboard for the Coordinating Data Steward (CDS) role in WUR Social Sciences Group (SSG).
 
@@ -52,7 +52,7 @@ LICENSE                 Optional MIT license text
 
 ## Updating the dashboard
 
-This v0.3 package uses a new browser local-storage key (`ssg-cds-dashboard-v03`) so the September 2026 refresh appears cleanly. If you have made edits in the previous live dashboard, export them first and import them after replacing the files.
+This v0.4 package uses a new browser local-storage key (`ssg-cds-dashboard-v04`) so the December 2026 refresh appears cleanly. If you have made edits in the previous live dashboard, export them first and import them after replacing the files.
 
 The dashboard runs fully in the browser. You can:
 
@@ -87,3 +87,19 @@ This refresh brings the dashboard from the June 2026 handover baseline up to dat
 - Several June-dated tasks with no confirmed outcome on record are marked **Pending confirmation** rather than assumed Done, so the This Week overdue count reflects genuine uncertainty rather than either false completion or a wall of stale red overdue items.
 
 Everything above is drawn from what has been discussed with Claude in the CDS Data Stewardship workspace; none of it should be treated as a substitute for checking directly with Laura, the Privacy Officer route, or the DS community before acting on any Pending confirmation item.
+
+## v0.4 update notes (December 2026)
+
+**File-name fix.** The September refresh was uploaded as `App.js` and `data/Defaultdata.js`, but `index.html` loads `app.js` and `data/defaultData.js`. GitHub Pages is case-sensitive, so the live site kept serving the June v0.2 data. This release puts the current code and data in the lowercase files and removes the capitalised duplicates. When uploading through the GitHub web interface, delete `App.js` and `data/Defaultdata.js` as well.
+
+Main content changes, kept at the same non-confidential, role-based level:
+
+- Meet-up: the first SSG DS meeting moved from 15 to 30 September, with a Red Flag Clinic built on a 12-month analysis of researcher RDM questions. Outcomes still to be logged.
+- Communication: Data Espresso reached Issue #5 (7 December). Open Science NL FAIR Research Outputs call circulated to WU data stewards.
+- Tools: the simplified RDM advisory tool based on the WSER flowchart is now shared with researchers (task marked done; amber flags kept).
+- Funder DMPs: AKIS4FNSSA (review draft 1 February 2027, submission end of February) and AMICADE (due within project month 6) added as tasks, timeline items and a new routing row.
+- Field data collection: new issues, decisions and tasks for KoboToolbox approval under conditions (Track 1), a proposed WUR-hosted ODK Central pilot (Track 2) and Google Drive with partners. Privacy and security meeting 14 December; seed programmes meeting on data sharing agreements and ethical clearance 15 December. The list of projects using these tools is deliberately not in this repository.
+- Workload: a new risk records that the CDS is absorbing WSER project-level requests; project advisory now goes on project hours. Linked to the 2027 goals discussion with the WSER team lead.
+- Still amber, no update since September: Yoda DPIA, SmartPIA to RoPA transition, Law and Philosophy DS appointments, WSER DS appointments, six-month review date.
+
+Export any edits from the old live dashboard before replacing the files, then import them after if you need them.

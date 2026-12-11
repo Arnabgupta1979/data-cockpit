@@ -1,4 +1,4 @@
-const STORAGE_KEY = "ssg-cds-dashboard-v02";
+const STORAGE_KEY = "ssg-cds-dashboard-v04";
 let state = loadState();
 let currentView = "overview";
 
@@ -326,7 +326,7 @@ function renderDecisions() {
     <section class="card">
       <p class="eyebrow">Settled decisions and active constraints</p>
       <h2>Decision log</h2>
-      <p class="muted">Use this to keep the June 2026 baseline stable. Decisions here should be factual and short; sensitive details stay outside GitHub.</p>
+      <p class="muted">Use this to keep the December 2026 baseline stable. Decisions here should be factual and short; sensitive details stay outside GitHub.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Date</th><th>Decision</th><th>Detail</th><th>Status</th></tr></thead>
